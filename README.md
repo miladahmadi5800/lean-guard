@@ -1,6 +1,6 @@
 # Lean Guard 🛡️
 
-**اسکیل بهینه‌سازی و امنیت کد برای Claude و ChatGPT — مخصوص وردپرس، ووکامرس و هر سایت دیگری**
+**اسکیل بهینه‌سازی و امنیت کد برای Claude — مخصوص وردپرس، ووکامرس و هر سایت دیگری**
 
 > هر قالب، افزونه یا اسکریپتی که هوش مصنوعی برایتان می‌نویسد، با Lean Guard سبک، سریع، امن و بدون لو رفتن کلید API تحویل داده می‌شود و همراهش یک گزارش با عدد و مدرک می‌آید.
 
@@ -87,10 +87,7 @@ python3 scripts/asset_report.py  ./my-plugin --before ./my-plugin-old
 
 ### Claude
 - **Claude Code:** پوشهٔ ریپو را با نام `lean-guard` در `~/.claude/skills/` کپی کنید (یا در `.claude/skills/` داخل پروژه).
-- **Claude.ai / اپ Claude:** ریپو را دانلود کنید (Code ← Download ZIP)، پوشهٔ `chatgpt` را از آن حذف کنید، نام پوشه را `lean-guard` بگذارید، آن را zip کنید و به عنوان اسکیل سفارشی آپلود کنید. این کار در صورتی ممکن است که پلن یا سازمان شما اجازه بدهد.
-
-### ChatGPT
-راهنمای قدم‌به‌قدم ساخت Custom GPT در [`chatgpt/README.md`](chatgpt/README.md) آمده است.
+- **Claude.ai / اپ Claude:** ریپو را دانلود کنید (Code ← Download ZIP)، نام پوشه را `lean-guard` بگذارید، آن را zip کنید و به عنوان اسکیل سفارشی آپلود کنید. این کار در صورتی ممکن است که پلن یا سازمان شما اجازه بدهد.
 
 ## مثال استفاده
 
@@ -113,8 +110,7 @@ lean-guard/
 │   ├── wordpress.md         # وردپرس و ووکامرس
 │   ├── rtl-a11y-seo.md      # فارسی، دسترس‌پذیری، سئو
 │   └── delivery-report.md   # قالب گزارش تحویل
-├── scripts/                 # ابزارهای بررسی خودکار
-└── chatgpt/                 # نسخهٔ ChatGPT
+└── scripts/                 # ابزارهای بررسی خودکار
 ```
 
 ## ⚠️ یک نکتهٔ مهم
@@ -131,11 +127,11 @@ lean-guard/
 
 ## English
 
-**Lean Guard** is a Claude skill (with a ChatGPT Custom GPT version) that makes every theme, plugin or script the AI writes or reviews lean, fast, secure and compatible, and proves it with a measured delivery report. WordPress/WooCommerce first; works for any web stack.
+**Lean Guard** is a Claude skill that makes every theme, plugin or script the AI writes or reviews lean, fast, secure and compatible, and proves it with a measured delivery report. WordPress/WooCommerce first; works for any web stack.
 
 Conditional asset loading, no unnecessary dependencies, minified output with readable source, Core Web Vitals budgets, Persian/RTL-aware fonts and CSS, full WordPress security APIs, API keys kept server-side only (env / wp-config / sodium-encrypted) behind a rate-limited proxy, HPOS compatibility, clean uninstall, WCAG AA, SEO-safe markup, and three zero-dependency audit scripts.
 
-Install: copy this repo as a `lean-guard` folder into `~/.claude/skills/` (Claude Code), or zip it (without `chatgpt/`) and upload as a custom skill. For ChatGPT see `chatgpt/README.md`.
+Install: copy this repo as a `lean-guard` folder into `~/.claude/skills/` (Claude Code), or zip it and upload as a custom skill.
 
 ## License
 
