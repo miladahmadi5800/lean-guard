@@ -40,7 +40,9 @@ python3 scripts/asset_report.py  ./my-plugin --before ./my-plugin-old
 
 در Claude Code، این ریپو را با نام `lean-guard` در `~/.claude/skills/` کپی کنید. اگر فقط برای یک پروژه می‌خواهید، در `.claude/skills/` همان پروژه بگذارید.
 
-در Claude.ai یا اپ Claude، ریپو را از Code و بعد Download ZIP دانلود کنید، نام پوشه را `lean-guard` بگذارید، دوباره zip کنید و به عنوان اسکیل سفارشی آپلود کنید. این امکان به پلن و تنظیمات حسابتان بستگی دارد.
+در Claude.ai یا اپ Claude، ریپو را از Code و بعد Download ZIP دانلود کنید، پوشهٔ `chatgpt` را از آن حذف کنید، نام پوشه را `lean-guard` بگذارید، دوباره zip کنید و به عنوان اسکیل سفارشی آپلود کنید. این امکان به پلن و تنظیمات حسابتان بستگی دارد.
+
+برای ChatGPT هم نسخه‌ای در پوشهٔ `chatgpt` هست. نحوهٔ ساختن Custom GPT با آن در [`chatgpt/README.md`](chatgpt/README.md) توضیح داده شده.
 
 ## استفاده
 
@@ -60,7 +62,8 @@ python3 scripts/asset_report.py  ./my-plugin --before ./my-plugin-old
 lean-guard/
 ├── SKILL.md            دستورالعمل اصلی
 ├── references/         راهنماهای امنیت، کلیدها، سرعت، وردپرس، فارسی و سئو، گزارش تحویل
-└── scripts/            سه ابزار بررسی
+├── scripts/            سه ابزار بررسی
+└── chatgpt/            نسخهٔ ChatGPT
 ```
 
 ## مشارکت
@@ -73,7 +76,7 @@ lean-guard/
 
 Lean Guard is a Claude skill for writing and reviewing WordPress, WooCommerce and general web code. It keeps assets lean and loaded only where needed, applies WordPress security APIs throughout, keeps API keys on the server behind a rate-limited endpoint, stays compatible with PHP 8, HPOS and caching plugins, handles Persian/RTL properly, and ends each task with a short measured report. Three dependency-free Python scripts are included for secret scanning, WordPress auditing and asset size reports.
 
-To install, copy this repo as a `lean-guard` folder into `~/.claude/skills/`, or zip it and upload it as a custom skill.
+To install, copy this repo as a `lean-guard` folder into `~/.claude/skills/`, or zip it (without `chatgpt/`) and upload it as a custom skill. A ChatGPT Custom GPT version is in `chatgpt/`.
 
 ## License
 
